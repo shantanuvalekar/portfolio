@@ -63,7 +63,7 @@ export default function Hero() {
               : "-translate-x-32 opacity-0"
           } ps-4`}
         >
-          Shan
+          Shantanu
         </div>
 
         <div className="col-span-4" />
