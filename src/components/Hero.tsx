@@ -75,7 +75,7 @@ export default function Hero() {
               : "translate-x-32 opacity-0"
           } ps-10`}
         >
-
+          Valekar
         </div>
       </div>
 
